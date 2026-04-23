@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800' role='img' aria-label='Learning Tower Collections'>
+  <defs>
+    <linearGradient id='g' x1='0' x2='1' y1='0' y2='1'>
+      <stop offset='0%' stop-color='#F7F3EE'/>
+      <stop offset='100%' stop-color='#C8A27A'/>
+    </linearGradient>
+  </defs>
+  <rect width='1200' height='800' fill='url(#g)'/>
+  <rect x='60' y='60' width='1080' height='680' rx='30' fill='none' stroke='#3D2B1F' stroke-width='4' stroke-dasharray='10 8'/>
+  <text x='600' y='370' text-anchor='middle' font-family='Inter, Arial, sans-serif' font-size='58' font-weight='700' fill='#3D2B1F'>Learning Tower Collections</text>
+  <text x='600' y='430' text-anchor='middle' font-family='Inter, Arial, sans-serif' font-size='30' fill='#3D2B1F'>KIVARO Learning Tower Visual Placeholder</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 120' role='img' aria-label='KIVARO horizontal logo'>
+  <rect width='520' height='120' rx='16' fill='none'/>
+  <g transform='translate(14,12)'>
+    <rect width='96' height='96' rx='14' fill='#F7F3EE' stroke='#E7DCC6'/>
+    <path d='M16 66L48 28l32 38' fill='none' stroke='#3D2B1F' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/>
+    <rect x='38' y='50' width='20' height='24' rx='3' fill='#C8A27A'/>
+  </g>
+  <text x='130' y='72' font-family='Inter, Arial, sans-serif' font-size='56' font-weight='700' letter-spacing='4' fill='#3D2B1F'>KIVARO</text>
+  <text x='132' y='98' font-family='Inter, Arial, sans-serif' font-size='18' font-weight='500' letter-spacing='2' fill='#A3B18A'>KIDS FURNITURE</text>
+</svg>
