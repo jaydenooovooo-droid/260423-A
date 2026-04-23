@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180' role='img' aria-label='KIVARO badge logo'>
+  <circle cx='90' cy='90' r='84' fill='#F7F3EE' stroke='#3D2B1F' stroke-width='4'/>
+  <circle cx='90' cy='90' r='64' fill='none' stroke='#E7DCC6' stroke-width='6'/>
+  <path d='M58 104L90 64l32 40' fill='none' stroke='#3D2B1F' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/>
+  <rect x='80' y='88' width='20' height='24' rx='3' fill='#C8A27A'/>
+  <text x='90' y='34' text-anchor='middle' font-family='Inter, Arial, sans-serif' font-size='14' letter-spacing='2' fill='#3D2B1F'>KIVARO</text>
+  <text x='90' y='154' text-anchor='middle' font-family='Inter, Arial, sans-serif' font-size='10' letter-spacing='1.5' fill='#A3B18A'>LEARNING TOWER</text>
+</svg>
