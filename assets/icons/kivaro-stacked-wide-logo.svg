@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" role="img" aria-label="KIVARO Stacked Wide Logo">
+  <rect width="360" height="180" fill="transparent"/>
+  <g transform="translate(150,14)">
+    <rect width="60" height="60" rx="12" fill="#F7F3EE" stroke="#E7DCC6"/>
+    <path d="M14 40L30 20l16 20" fill="none" stroke="#3D2B1F" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M22 40V30h16v10" fill="none" stroke="#C8A27A" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <text x="74" y="110" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="5" fill="#3D2B1F">KIVARO</text>
+  <text x="77" y="140" font-family="Inter, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#C8A27A">MONTESSORI KIDS FURNITURE</text>
+</svg>

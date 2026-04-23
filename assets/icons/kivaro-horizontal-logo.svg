@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 70" role="img" aria-label="KIVARO Horizontal Logo">
+  <rect width="320" height="70" fill="transparent"/>
+  <g transform="translate(8,8)">
+    <rect width="54" height="54" rx="10" fill="#F7F3EE" stroke="#E7DCC6"/>
+    <path d="M12 36L27 18l15 18" fill="none" stroke="#3D2B1F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M19 36v-9h16v9" fill="none" stroke="#C8A27A" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+  <text x="78" y="33" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#3D2B1F">KIVARO</text>
+  <text x="79" y="53" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#A3B18A">LEARNING TOWER MANUFACTURER</text>
+</svg>

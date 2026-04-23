@@ -1,0 +1,107 @@
+/* 全站基础样式：KIVARO 官方配色与字体系统 */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --cream: #F7F3EE;
+  --wood-light: #E7DCC6;
+  --walnut: #3D2B1F;
+  --sand: #C8A27A;
+  --sage: #A3B18A;
+  --text-soft: rgba(61, 43, 31, 0.86);
+  --border: rgba(61, 43, 31, 0.12);
+  --container: min(1160px, 92vw);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text-soft);
+  background: var(--cream);
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; border-radius: 16px; }
+.container { width: var(--container); margin: 0 auto; }
+.section { padding: 72px 0; }
+.section.alt { background: var(--wood-light); }
+h1,h2 { font-family: 'Cormorant Garamond', serif; color: var(--walnut); margin: 0 0 16px; }
+h1 { font-size: clamp(2.2rem, 7vw, 4.4rem); letter-spacing: 0.08em; line-height: 1.08; }
+h2 { font-size: clamp(2rem, 4vw, 2.6rem); }
+h3 { font-family: 'Inter', sans-serif; font-weight: 600; font-size: clamp(1.1rem, 2.2vw, 1.32rem); color: var(--walnut); margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+.lead { font-size: 1.07rem; max-width: 70ch; }
+
+/* Header 与导航 */
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(247,243,238,.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+.nav-wrap { display: flex; align-items: center; justify-content: space-between; min-height: 78px; }
+.logo img { width: 230px; border-radius: 0; }
+.nav-toggle { display: none; background: transparent; border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; color: var(--walnut); }
+.nav-menu { display: flex; gap: 20px; align-items: center; }
+.nav-menu a { font-weight: 500; }
+.nav-cta { background: var(--sand); color: #fff; padding: 12px 16px; border-radius: 999px; font-size: .86rem; letter-spacing: .08em; text-transform: uppercase; }
+
+/* 首页 Hero 首屏模块 */
+.hero { padding: 80px 0 68px; }
+.hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 36px; align-items: center; }
+.badge { display: inline-flex; gap: 8px; align-items: center; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: #fff; font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.btn { display: inline-block; padding: 14px 22px; border-radius: 999px; border: 1px solid transparent; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: .82rem; }
+.btn.primary { background: var(--sand); color: #fff; }
+.btn.secondary { border-color: var(--walnut); color: var(--walnut); }
+.hero-card { background: #fff; padding: 18px; border: 1px solid var(--border); border-radius: 20px; }
+
+/* 组件 */
+.trust-bar { display: grid; grid-template-columns: repeat(5,1fr); gap: 12px; margin-top: 22px; }
+.trust-item { text-align: center; background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 12px; font-size: .86rem; color: var(--walnut); }
+.grid-2 { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 18px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.tag { font-size: .76rem; padding: 5px 10px; border-radius: 999px; background: rgba(200,162,122,.18); color: var(--walnut); }
+.small-note { color: var(--sage); font-size: .86rem; }
+
+/* 首页视频区域 */
+.video-wrap { display: grid; grid-template-columns: .95fr 1.05fr; gap: 24px; align-items: center; }
+.video-cover { position: relative; overflow: hidden; border-radius: 20px; }
+.video-play-btn { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%,-50%); width: 76px; height: 76px; border: none; border-radius: 999px; background: rgba(61,43,31,.9); color: #fff; font-size: 1.6rem; cursor: pointer; }
+video { width: 100%; border-radius: 16px; }
+
+/* FAQ */
+.faq-item { border-top: 1px solid var(--border); }
+.faq-q { width: 100%; background: none; border: none; text-align: left; padding: 16px 0; font-weight: 600; color: var(--walnut); cursor: pointer; }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
+.faq-item.open .faq-a { max-height: 180px; }
+
+/* 联系表单模块 */
+form { display: grid; gap: 14px; }
+label { font-size: .9rem; color: var(--walnut); font-weight: 500; }
+input,select,textarea {
+  width: 100%; padding: 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: #fff; font: inherit; color: var(--text-soft);
+}
+textarea { min-height: 140px; resize: vertical; }
+
+/* Footer */
+.site-footer { background: var(--walnut); color: #fff; padding: 40px 0 30px; margin-top: 36px; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 20px; align-items: start; }
+.footer-logo { width: 220px; border-radius: 0; }
+.footer-link { color: rgba(255,255,255,.92); display: block; margin: 6px 0; }
+
+/* 移动端适配 */
+@media (max-width: 980px) {
+  .hero-grid,.video-wrap,.grid-2,.grid-3,.footer-grid { grid-template-columns: 1fr; }
+  .trust-bar { grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width: 780px) {
+  .nav-toggle { display: block; }
+  .nav-menu {
+    position: absolute; left: 4vw; right: 4vw; top: 74px; background: var(--cream);
+    border: 1px solid var(--border); border-radius: 14px; padding: 12px; flex-direction: column;
+    align-items: stretch; display: none;
+  }
+  .nav-menu.open { display: flex; }
+  .nav-cta { text-align: center; }
+  .section { padding: 56px 0; }
+  .hero { padding: 56px 0; }
+}
